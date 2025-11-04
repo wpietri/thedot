@@ -1,0 +1,7 @@
+# PostgreSQL
+# ------------------------------------------------------------------------------
+POSTGRES_HOST=postgres
+POSTGRES_PORT=5432
+POSTGRES_DB=thedot
+POSTGRES_USER=oJfWYdlJnPyZXLiXqBnwTZEvwTfBHzSw
+POSTGRES_PASSWORD=qJD5RSHVJqj7PXflk4GmHf52dMy2QLiWjiMOVM3Timkm59zGw8aHgxtDcCK3o1MO
